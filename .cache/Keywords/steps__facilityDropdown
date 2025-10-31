@@ -1,0 +1,30 @@
+{
+  "keywordFileContentHash": "659794674D2340A535444A22762D737A",
+  "keywordClasses": [
+    {
+      "name": "steps.facilityDropdown",
+      "keywordMethods": [
+        {
+          "name": "facilityDrp",
+          "parameters": [
+            {
+              "name": "facilityValue",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

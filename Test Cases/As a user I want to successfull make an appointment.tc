@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>As a user I want to successfull make an appointment</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>96e7ca31-7e31-4411-97d3-1deec60746a5</testCaseGuid>
+</TestCaseEntity>

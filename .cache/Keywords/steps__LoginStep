@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "F722A534A842403529EE85ED93FB8B0E",
+  "keywordClasses": [
+    {
+      "name": "steps.LoginStep",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": true
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>As a user I want to verify a validation when mandatory fields are left blank</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>fcdbd325-0225-40f1-8929-586e05fce9ad</testCaseGuid>
+</TestCaseEntity>
